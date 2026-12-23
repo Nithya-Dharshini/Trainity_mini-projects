@@ -8,4 +8,4 @@ Completed 8 analytics mini-projects using SQL and Excel across domains including
 
 ## Project Dashboard
 
-![Project dashboard](images/dashboard.png)
+![Project dashboard](images/dashboard.jpeg)
